@@ -1,32 +1,14 @@
-//
-//  BeforeBuyApp.swift
-//  BeforeBuy
-//
-//  Created by tt0s on 13.08.2026.
-//
-
 import SwiftUI
 import SwiftData
 
 @main
 struct BeforeBuyApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+    @MainActor private let container = AppContainer.live()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView(container: container)
         }
-        .modelContainer(sharedModelContainer)
+        .modelContainer(container.modelContainer)
     }
 }

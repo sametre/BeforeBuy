@@ -1,0 +1,2178 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "1 day before": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 gün önce"
+          }
+        }
+      }
+    },
+    "3 days before": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 gün önce"
+          }
+        }
+      }
+    },
+    "7 days before": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 gün önce"
+          }
+        }
+      }
+    },
+    "7-day trial": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 günlük deneme"
+          }
+        }
+      }
+    },
+    "About": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hakkında"
+          }
+        }
+      }
+    },
+    "Active": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktif"
+          }
+        }
+      }
+    },
+    "Active · Yearly": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktif · Yıllık"
+          }
+        }
+      }
+    },
+    "Add Manually": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manuel Ekle"
+          }
+        }
+      }
+    },
+    "Advanced purchase insights": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelişmiş satın alma analizleri"
+          }
+        }
+      }
+    },
+    "All": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tümü"
+          }
+        }
+      }
+    },
+    "Analyzing": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analiz Ediliyor"
+          }
+        }
+      }
+    },
+    "Result": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonuç"
+          }
+        }
+      }
+    },
+    "Amount": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutar"
+          }
+        }
+      }
+    },
+    "An extra shipping cost applies to this order.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu siparişe ek kargo ücreti uygulanıyor."
+          }
+        }
+      }
+    },
+    "Analyze": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analiz Et"
+          }
+        }
+      }
+    },
+    "Analyze Link": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlantıyı Analiz Et"
+          }
+        }
+      }
+    },
+    "Analyze Purchase": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın Almayı Analiz Et"
+          }
+        }
+      }
+    },
+    "Analyze Screenshot": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran Görüntüsünü Analiz Et"
+          }
+        }
+      }
+    },
+    "Analyze a screenshot and BeforeBuy will keep it here.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir ekran görüntüsü analiz edin, BeforeBuy burada saklasın."
+          }
+        }
+      }
+    },
+    "Analyze a screenshot to start building your purchase history.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma geçmişinizi oluşturmak için bir ekran görüntüsü analiz edin."
+          }
+        }
+      }
+    },
+    "Analyzing purchase": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma analiz ediliyor"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik"
+          }
+        }
+      }
+    },
+    "Automatic renewal": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik yenileme"
+          }
+        }
+      }
+    },
+    "BeforeBuy Insight": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeforeBuy Analizi"
+          }
+        }
+      }
+    },
+    "BeforeBuy Pro": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeforeBuy Pro"
+          }
+        }
+      }
+    },
+    "BeforeBuy will check": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeforeBuy şunları kontrol edecek"
+          }
+        }
+      }
+    },
+    "Billing": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faturalama"
+          }
+        }
+      }
+    },
+    "Billing Frequency": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faturalama Sıklığı"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İptal"
+          }
+        }
+      }
+    },
+    "Cancelled": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İptal Edildi"
+          }
+        }
+      }
+    },
+    "Change Image": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görseli Değiştir"
+          }
+        }
+      }
+    },
+    "Checking payment terms": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ödeme koşulları kontrol ediliyor"
+          }
+        }
+      }
+    },
+    "Coming Soon": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yakında"
+          }
+        }
+      }
+    },
+    "Considering": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Düşünülüyor"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam Et"
+          }
+        }
+      }
+    },
+    "Continue with Yearly": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yıllık ile Devam Et"
+          }
+        }
+      }
+    },
+    "Could Not Load History": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçmiş Yüklenemedi"
+          }
+        }
+      }
+    },
+    "Could Not Load Purchases": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın Almalar Yüklenemedi"
+          }
+        }
+      }
+    },
+    "Could not restore purchases. Please try again.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın almalar geri yüklenemedi. Lütfen tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Create Reminder": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatırlatıcı Oluştur"
+          }
+        }
+      }
+    },
+    "Currency": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para Birimi"
+          }
+        }
+      }
+    },
+    "Custom": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Özel"
+          }
+        }
+      }
+    },
+    "Data": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veri"
+          }
+        }
+      }
+    },
+    "Default Currency": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varsayılan Para Birimi"
+          }
+        }
+      }
+    },
+    "Delete All Data": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm Verileri Sil"
+          }
+        }
+      }
+    },
+    "Done": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitti"
+          }
+        }
+      }
+    },
+    "Double-check the details": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detayları kontrol edin"
+          }
+        }
+      }
+    },
+    "Edit Details": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detayları Düzenle"
+          }
+        }
+      }
+    },
+    "Ends today": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugün sona eriyor"
+          }
+        }
+      }
+    },
+    "Expired": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Süresi Doldu"
+          }
+        }
+      }
+    },
+    "Finding important dates": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önemli tarihler bulunuyor"
+          }
+        }
+      }
+    },
+    "Finding prices": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fiyatlar bulunuyor"
+          }
+        }
+      }
+    },
+    "Fine-tune reminder timing here soon.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatırlatıcı zamanlamasını yakında burada ayarlayabileceksiniz."
+          }
+        }
+      }
+    },
+    "Free": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ücretsiz"
+          }
+        }
+      }
+    },
+    "Free trial ends": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ücretsiz deneme sona eriyor"
+          }
+        }
+      }
+    },
+    "Future premium features": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelecekteki premium özellikler"
+          }
+        }
+      }
+    },
+    "Good afternoon": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İyi günler"
+          }
+        }
+      }
+    },
+    "Good evening": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İyi akşamlar"
+          }
+        }
+      }
+    },
+    "Good morning": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Günaydın"
+          }
+        }
+      }
+    },
+    "History": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçmiş"
+          }
+        }
+      }
+    },
+    "Home": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ana Sayfa"
+          }
+        }
+      }
+    },
+    "I Bought It": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın Aldım"
+          }
+        }
+      }
+    },
+    "Ignore": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yok Say"
+          }
+        }
+      }
+    },
+    "Ignored": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yok Sayıldı"
+          }
+        }
+      }
+    },
+    "Important Dates": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önemli Tarihler"
+          }
+        }
+      }
+    },
+    "Key dates": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önemli tarihler"
+          }
+        }
+      }
+    },
+    "Keeping this subscription for 12 months will cost approximately %@.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu aboneliği 12 ay sürdürmek yaklaşık %@ tutacak."
+          }
+        }
+      }
+    },
+    "Know before\nyou buy.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almadan\nönce bil."
+          }
+        }
+      }
+    },
+    "Know what's worth your attention.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nelere dikkat etmeniz gerektiğini bilin."
+          }
+        }
+      }
+    },
+    "Language": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dil"
+          }
+        }
+      }
+    },
+    "Lifetime": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ömür Boyu"
+          }
+        }
+      }
+    },
+    "Link analysis isn't available yet. For now, take a screenshot of the page and analyze it instead.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlantı analizi henüz kullanılamıyor. Şimdilik sayfanın ekran görüntüsünü alıp onu analiz edin."
+          }
+        }
+      }
+    },
+    "Loading history": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçmiş yükleniyor"
+          }
+        }
+      }
+    },
+    "Loading your purchases": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın almalarınız yükleniyor"
+          }
+        }
+      }
+    },
+    "Manage Subscription": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aboneliği Yönet"
+          }
+        }
+      }
+    },
+    "Merchant": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satıcı"
+          }
+        }
+      }
+    },
+    "Monthly": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aylık"
+          }
+        }
+      }
+    },
+    "Needs attention": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dikkat gerekiyor"
+          }
+        }
+      }
+    },
+    "Next": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sıradaki"
+          }
+        }
+      }
+    },
+    "No Purchases Yet": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz Satın Alma Yok"
+          }
+        }
+      }
+    },
+    "No Results": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonuç Bulunamadı"
+          }
+        }
+      }
+    },
+    "No previous Pro purchase was found.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önceki bir Pro satın alımı bulunamadı."
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bildirimler"
+          }
+        }
+      }
+    },
+    "OK": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamam"
+          }
+        }
+      }
+    },
+    "One-Time": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tek Seferlik"
+          }
+        }
+      }
+    },
+    "Paste Link": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlantı Yapıştır"
+          }
+        }
+      }
+    },
+    "Paste a link": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir bağlantı yapıştır"
+          }
+        }
+      }
+    },
+    "Paste a product or checkout link and we'll analyze it.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir ürün veya ödeme bağlantısı yapıştırın, sizin için analiz edelim."
+          }
+        }
+      }
+    },
+    "Payment is charged to your Apple Account. Yearly plans renew automatically unless cancelled. Lifetime is a one-time purchase.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ödeme Apple Hesabınızdan tahsil edilir. Yıllık planlar iptal edilmediği sürece otomatik olarak yenilenir. Ömür boyu plan tek seferlik bir satın almadır."
+          }
+        }
+      }
+    },
+    "Plan": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plan"
+          }
+        }
+      }
+    },
+    "Powerful purchase intelligence, without limits.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sınırsız, güçlü satın alma zekası."
+          }
+        }
+      }
+    },
+    "Preferences": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tercihler"
+          }
+        }
+      }
+    },
+    "Preparing result": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonuç hazırlanıyor"
+          }
+        }
+      }
+    },
+    "Price": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fiyat"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gizlilik"
+          }
+        }
+      }
+    },
+    "Product": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ürün"
+          }
+        }
+      }
+    },
+    "Purchase": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın Alma"
+          }
+        }
+      }
+    },
+    "Purchase could not be deleted.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma silinemedi."
+          }
+        }
+      }
+    },
+    "Purchase could not be found.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma bulunamadı."
+          }
+        }
+      }
+    },
+    "Purchase could not be saved.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma kaydedilemedi."
+          }
+        }
+      }
+    },
+    "Purchase couldn't be completed. Please try again.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma tamamlanamadı. Lütfen tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Purchase pending approval. Pro will unlock automatically when it completes.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma onay bekliyor. Tamamlandığında Pro otomatik olarak açılacak."
+          }
+        }
+      }
+    },
+    "Purchased": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın Alındı"
+          }
+        }
+      }
+    },
+    "Purchases could not be loaded.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın almalar yüklenemedi."
+          }
+        }
+      }
+    },
+    "RECOMMENDED": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÖNERİLEN"
+          }
+        }
+      }
+    },
+    "Reading screenshot": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran görüntüsü okunuyor"
+          }
+        }
+      }
+    },
+    "Ready to analyze": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analiz için hazır"
+          }
+        }
+      }
+    },
+    "Real Cost": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerçek Maliyet"
+          }
+        }
+      }
+    },
+    "Recent Activity": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son Hareketler"
+          }
+        }
+      }
+    },
+    "Remind Before Trial Ends": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme Bitmeden Hatırlat"
+          }
+        }
+      }
+    },
+    "Remind Me": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatırlat"
+          }
+        }
+      }
+    },
+    "Remind me on": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şu tarihte hatırlat"
+          }
+        }
+      }
+    },
+    "Reminder Created": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatırlatıcı Oluşturuldu"
+          }
+        }
+      }
+    },
+    "Renewal": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenileme"
+          }
+        }
+      }
+    },
+    "Renewal Date": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenileme Tarihi"
+          }
+        }
+      }
+    },
+    "Renewal and cancellation are managed securely by Apple.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenileme ve iptal işlemleri Apple tarafından güvenle yönetilir."
+          }
+        }
+      }
+    },
+    "Renews": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenileniyor"
+          }
+        }
+      }
+    },
+    "Renews automatically": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik yenileniyor"
+          }
+        }
+      }
+    },
+    "Restore Purchases": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın Almaları Geri Yükle"
+          }
+        }
+      }
+    },
+    "Return Deadline": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İade Son Tarihi"
+          }
+        }
+      }
+    },
+    "Return window": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İade süresi"
+          }
+        }
+      }
+    },
+    "Return window closing": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İade süresi kapanıyor"
+          }
+        }
+      }
+    },
+    "Returned": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İade Edildi"
+          }
+        }
+      }
+    },
+    "Save": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydet"
+          }
+        }
+      }
+    },
+    "Saved to BeforeBuy": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeforeBuy'a Kaydedildi"
+          }
+        }
+      }
+    },
+    "Screenshot imported": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran görüntüsü alındı"
+          }
+        }
+      }
+    },
+    "Search purchases": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma ara"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar"
+          }
+        }
+      }
+    },
+    "Share directly from Safari, Instagram, TikTok and more.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safari, Instagram, TikTok ve daha fazlasından doğrudan paylaşın."
+          }
+        }
+      }
+    },
+    "Shipping": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kargo"
+          }
+        }
+      }
+    },
+    "Shipping cost applies": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kargo ücreti uygulanıyor"
+          }
+        }
+      }
+    },
+    "Some details may be off": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bazı detaylar hatalı olabilir"
+          }
+        }
+      }
+    },
+    "Some details may not exactly match the screenshot.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bazı detaylar ekran görüntüsüyle tam olarak eşleşmeyebilir."
+          }
+        }
+      }
+    },
+    "Status": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durum"
+          }
+        }
+      }
+    },
+    "Subscription": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abonelik"
+          }
+        }
+      }
+    },
+    "Subscriptions": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abonelikler"
+          }
+        }
+      }
+    },
+    "The return window for this purchase closes soon.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu satın almanın iade süresi yakında kapanıyor."
+          }
+        }
+      }
+    },
+    "This Month": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu Ay"
+          }
+        }
+      }
+    },
+    "This removes every analyzed purchase from this device. This cannot be undone.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu, bu cihazdaki tüm analiz edilmiş satın almaları kaldırır. Bu işlem geri alınamaz."
+          }
+        }
+      }
+    },
+    "This subscription will continue until cancelled.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu abonelik iptal edilene kadar devam edecek."
+          }
+        }
+      }
+    },
+    "Today": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugün"
+          }
+        }
+      }
+    },
+    "Tomorrow": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yarın"
+          }
+        }
+      }
+    },
+    "Trial": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme"
+          }
+        }
+      }
+    },
+    "Trial End Date": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme Bitiş Tarihi"
+          }
+        }
+      }
+    },
+    "Trial ending soon": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme süresi bitiyor"
+          }
+        }
+      }
+    },
+    "Trial ends": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme bitiyor"
+          }
+        }
+      }
+    },
+    "Try a different search or filter.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Farklı bir arama veya filtre deneyin."
+          }
+        }
+      }
+    },
+    "Unable to load plans. Please try again.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planlar yüklenemedi. Lütfen tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Understand the real cost in seconds.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerçek maliyeti saniyeler içinde anlayın."
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilinmiyor"
+          }
+        }
+      }
+    },
+    "Unknown Merchant": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilinmeyen Satıcı"
+          }
+        }
+      }
+    },
+    "Unlimited purchase analysis": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sınırsız satın alma analizi"
+          }
+        }
+      }
+    },
+    "Unlimited smart reminders": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sınırsız akıllı hatırlatıcı"
+          }
+        }
+      }
+    },
+    "Unlock Lifetime": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ömür Boyu Aç"
+          }
+        }
+      }
+    },
+    "Upgrade": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yükselt"
+          }
+        }
+      }
+    },
+    "Version": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sürüm"
+          }
+        }
+      }
+    },
+    "We couldn't verify this purchase.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu satın almayı doğrulayamadık."
+          }
+        }
+      }
+    },
+    "We had trouble reading some details from this screenshot.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu ekran görüntüsündeki bazı detayları okumakta sorun yaşadık."
+          }
+        }
+      }
+    },
+    "We'll remind you before this date arrives.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu tarih gelmeden önce sizi hatırlatacağız."
+          }
+        }
+      }
+    },
+    "Weekly": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haftalık"
+          }
+        }
+      }
+    },
+    "Welcome to BeforeBuy Pro": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeforeBuy Pro'ya Hoş Geldiniz"
+          }
+        }
+      }
+    },
+    "When should we remind you?": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sizi ne zaman hatırlatalım?"
+          }
+        }
+      }
+    },
+    "Yearly": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yıllık"
+          }
+        }
+      }
+    },
+    "Your free trial is ending soon.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ücretsiz deneme süreniz yakında bitiyor."
+          }
+        }
+      }
+    },
+    "Your purchases were restored.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın almalarınız geri yüklendi."
+          }
+        }
+      }
+    },
+    "Your verified Pro access is now active.": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doğrulanmış Pro erişiminiz artık aktif."
+          }
+        }
+      }
+    },
+    "coming up in the next 30 days": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "önümüzdeki 30 gün içinde"
+          }
+        }
+      }
+    },
+    "mo": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ay"
+          }
+        }
+      }
+    },
+    "per year": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yıllık"
+          }
+        }
+      }
+    },
+    "wk": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hf"
+          }
+        }
+      }
+    },
+    "yr": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yıl"
+          }
+        }
+      }
+    },
+    "₺499 / mo": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "₺499 / ay"
+          }
+        }
+      }
+    },
+    "per year · %ld × %@": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yıllık · %ld × %@"
+          }
+        }
+      }
+    },
+    "1 day left": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 gün kaldı"
+          }
+        }
+      }
+    },
+    "%ld days left": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld gün kaldı"
+          }
+        }
+      }
+    },
+    "coming up · 1 renewal": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 yenileme yaklaşıyor"
+          }
+        }
+      }
+    },
+    "coming up · %ld renewals": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld yenileme yaklaşıyor"
+          }
+        }
+      }
+    },
+    "in %ld days": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld gün içinde"
+          }
+        }
+      }
+    },
+    "%@ today": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugün: %@"
+          }
+        }
+      }
+    },
+    "%@ tomorrow": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yarın: %@"
+          }
+        }
+      }
+    },
+    "%@ · %ld days left": {
+      "extractionState": "manual",
+      "shouldGenerateSymbol": false,
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %ld gün kaldı"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

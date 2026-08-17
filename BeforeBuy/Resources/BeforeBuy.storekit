@@ -1,0 +1,78 @@
+{
+  "identifier" : "A8AE356E-7A61-49F6-A6F6-EB0DF793728B",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "1499",
+      "familyShareable" : false,
+      "internalID" : "EE2C049A-7A54-40BD-8B65-EF56020EC107",
+      "localizations" : [
+        {
+          "description" : "Unlock BeforeBuy Pro forever.",
+          "displayName" : "BeforeBuy Pro Lifetime",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "BeforeBuy Pro'nun kilidini ömür boyu açın.",
+          "displayName" : "BeforeBuy Pro Ömür Boyu",
+          "locale" : "tr_TR"
+        }
+      ],
+      "productID" : "com.beforebuy.pro.lifetime",
+      "referenceName" : "Pro Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "4C98C201-AB59-47F6-BB07-D3DB16B52F54",
+      "localizations" : [
+
+      ],
+      "name" : "BeforeBuy Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "499",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "783E4B19-6EC5-4CA6-BA6D-E2F282F7344C",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited analysis, reminders and advanced insights.",
+              "displayName" : "BeforeBuy Pro Yearly",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Sınırsız analiz, hatırlatıcı ve gelişmiş içgörüler.",
+              "displayName" : "BeforeBuy Pro Yıllık",
+              "locale" : "tr_TR"
+            }
+          ],
+          "productID" : "com.beforebuy.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "4C98C201-AB59-47F6-BB07-D3DB16B52F54",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

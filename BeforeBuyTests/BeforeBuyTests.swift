@@ -1,38 +1,73 @@
-//
-//  BeforeBuyTests.swift
-//  BeforeBuyTests
-//
-//  Created by tt0s on 13.08.2026.
-//
-
-import XCTest
+import Foundation
+import SwiftData
+import Testing
 @testable import BeforeBuy
 
-final class BeforeBuyTests: XCTestCase {
+@MainActor
+struct BeforeBuyTests {
+    @Test func moneyUppercasesCurrencyCode() throws {
+        let amount = try #require(Decimal(string: "499.90"))
+        let money = Money(amount: amount, currencyCode: "try")
 
-    override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
+        #expect(money.currencyCode == "TRY")
+        #expect(money.amount == amount)
     }
 
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
+    @Test func repositorySavesAndFetchesPurchase() async throws {
+        let container = try SwiftDataContainer.makeModelContainer(inMemory: true)
+        let context = ModelContext(container)
+        let repository = SwiftDataPurchaseRepository(context: context)
+        let purchase = Purchase(
+            merchant: "Adobe",
+            productName: "Creative Cloud",
+            price: Money(amount: Decimal(478), currencyCode: "TRY"),
+            status: .considering,
+            isRecurring: true,
+            billingCycle: .monthly,
+            renewalDate: Date(timeIntervalSince1970: 1_787_184_000),
+            analysis: PurchaseAnalysis(
+                merchant: "Adobe",
+                productName: "Creative Cloud",
+                detectedPrice: Money(amount: Decimal(478), currencyCode: "TRY"),
+                isRecurring: true,
+                automaticRenewal: true,
+                warnings: [.automaticRenewal],
+                confidenceScore: 0.9,
+                analyzer: .parser
+            )
+        )
+
+        try await repository.save(purchase)
+
+        let fetched = try await repository.fetch(id: purchase.id)
+        #expect(fetched?.merchant == "Adobe")
+        #expect(fetched?.price == Money(amount: Decimal(478), currencyCode: "TRY"))
+        #expect(fetched?.billingCycle == .monthly)
+        #expect(fetched?.analysis?.warnings == [.automaticRenewal])
     }
 
-    func testExample() throws {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-        // Any test you write for XCTest can be annotated as throws and async.
-        // Mark your test throws to produce an unexpected failure when your test encounters an uncaught error.
-        // Mark your test async to allow awaiting for asynchronous code to complete. Check the results with assertions afterwards.
-        // XCTest Documentation
-        // https://developer.apple.com/documentation/xctest
-    }
+    @Test func repositoryFiltersUpcomingDeadlines() async throws {
+        let container = try SwiftDataContainer.makeModelContainer(inMemory: true)
+        let context = ModelContext(container)
+        let repository = SwiftDataPurchaseRepository(context: context)
+        let now = Date(timeIntervalSince1970: 1_787_184_000)
+        let upcoming = Purchase(
+            merchant: "Canva",
+            status: .considering,
+            isRecurring: true,
+            renewalDate: now.addingTimeInterval(86400)
+        )
+        let expired = Purchase(
+            merchant: "Old Trial",
+            status: .expired,
+            isRecurring: true,
+            trialEndDate: now.addingTimeInterval(-86400)
+        )
 
-    func testPerformanceExample() throws {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
-        }
-    }
+        try await repository.save(upcoming)
+        try await repository.save(expired)
 
+        let results = try await repository.fetchUpcomingDeadlines(from: now)
+        #expect(results.map(\.merchant) == ["Canva"])
+    }
 }
